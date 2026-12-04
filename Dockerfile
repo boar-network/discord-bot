@@ -1,4 +1,4 @@
-FROM node:16-alpine
+FROM node:24-alpine
 
 RUN apk add --update --no-cache && \
     rm -rf /var/cache/apk/ && mkdir /var/cache/apk/ && \
